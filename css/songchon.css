@@ -218,3 +218,58 @@ body::before{opacity:.22}
 .sc-epi::after{display:none}
 .sc-epi h2{font-weight:400}
 .shorts{scrollbar-width:none}.shorts::-webkit-scrollbar{display:none}
+
+/* v7 (2026-12-18 검수): 제목 글꼴을 조선일보명조로 바꿔 다른 교회 페이지(Maru)와 구별. 곧은 획이 '정직'·고딕 종탑 모티프와 맞음 */
+@font-face{font-family:"ChosunMyungjo";font-weight:100 900;font-display:swap;src:url(https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_one@1.0/Chosunilbo_myungjo.woff) format("woff")}
+:root{--serif:"ChosunMyungjo","Noto Serif KR",serif}
+.sc-hero h1{letter-spacing:-.045em;line-height:1.12}
+.h2{letter-spacing:-.035em}
+.prologue blockquote{letter-spacing:-.03em}
+
+/* 35주년 사진, 체육관 행복축제 사진 */
+.y35{margin-top:52px;display:grid;grid-template-columns:minmax(0,600px) 1fr;gap:36px;align-items:end}
+.y35 img{width:100%;aspect-ratio:600/315;object-fit:cover;filter:saturate(.85)}
+.y35 figcaption,.stadium figcaption{font-size:14px;line-height:1.75;color:var(--muted);max-width:28em}
+.y35 figcaption b,.stadium figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:19px;color:var(--brick);margin-bottom:6px}
+.stadium{margin-top:52px;display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:36px;align-items:end}
+.stadium img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:saturate(.8)}
+.card .ph img[src*="park"]{object-fit:cover}
+
+/* 모바일 최소 글자 12px */
+.brand .wordmark em{font-size:12px}
+@media (max-width:760px){
+  .hero .kicker,.sc-hero .kicker{font-size:12px;letter-spacing:.06em}
+  .y35,.stadium{grid-template-columns:1fr;gap:12px}
+  .y35 figcaption,.stadium figcaption{font-size:13.5px}
+}
+/* 작은 원본은 원본 폭보다 크게 키우지 않음 */
+.stadium{grid-template-columns:minmax(0,320px) 1fr}
+.ao-ph{grid-template-columns:minmax(0,580px) 1fr}
+@media (max-width:760px){.stadium{grid-template-columns:minmax(0,320px)}}
+@media (max-width:760px){.ao-ph{grid-template-columns:1fr}}
+
+/* v8 · 2차: 초대 담임목사 박경배 목사 단락 */
+.founder{display:grid;grid-template-columns:minmax(260px,.8fr) 1.2fr;gap:clamp(28px,5vw,72px);margin-top:56px;padding:clamp(28px,4vw,52px);background:#FBF8F3;border:1px solid var(--line);align-items:start}
+.fd-ph{margin:0;position:sticky;top:96px}
+.fd-ph img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;background:#fff;border-radius:50% 50% 0 0/34% 34% 0 0;border:1px solid var(--line)}
+.fd-ph figcaption{font-size:12.5px;color:var(--muted);margin-top:12px;line-height:1.6}
+.fd-body .era{font-size:13px;color:var(--brick);letter-spacing:.06em;font-weight:500}
+.fd-body h3{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3vw,40px);line-height:1.25;margin:8px 0 22px;letter-spacing:-.02em}
+.fd-body>p{font-size:16px;line-height:1.85;color:var(--ink-2);margin-top:14px}
+.fd-years{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);margin-top:30px;border-top:1px solid var(--ink)}
+.fd-years li{padding:14px 12px 4px 0;font-size:13.5px;line-height:1.55;color:var(--muted);border-right:1px solid var(--line);padding-left:12px}
+.fd-years li:first-child{padding-left:0}
+.fd-years li:last-child{border-right:0}
+.fd-years b{display:block;font-family:var(--serif);font-weight:600;font-size:18px;color:var(--roof);margin-bottom:2px}
+.fd-note{font-size:13.5px!important;color:var(--muted)!important;margin-top:24px!important;line-height:1.7!important}
+.fd-note a{color:var(--brick);text-decoration:underline;text-underline-offset:3px}
+.people .founder+.lay{margin-top:28px}
+.people .shep{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){
+  .founder{grid-template-columns:1fr;padding:24px 20px}
+  .fd-ph{position:static;max-width:320px}
+  .fd-years{grid-template-columns:repeat(2,1fr)}
+  .fd-years li{padding-left:0;border-right:0;border-bottom:1px solid var(--line)}
+  .fd-body>p{font-size:15.5px}
+  .people .shep{grid-template-columns:1fr}
+}
