@@ -1,7 +1,4 @@
 /* 중앙성결교회 창립 120주년 헌정 페이지 (시안 v2) */
-@font-face{font-family:"Maru";font-weight:300;font-display:swap;src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Light.woff2) format("woff2")}
-@font-face{font-family:"Maru";font-weight:400;font-display:swap;src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Regular.woff2) format("woff2")}
-@font-face{font-family:"Maru";font-weight:600;font-display:swap;src:url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-SemiBold.woff2) format("woff2")}
 
 :root{
   --hanji:#F5F4F1; --hanji-2:#ECEAE5; --hanji-3:#DEDBD5;
@@ -9,7 +6,7 @@
   --night:#0F1011; --night-2:#17181A; --on-night:#EDECE9; --on-night-2:#A3A4A6;
   --brass:#8C826F; --brass-2:#C8C0B1; --seal:#141414; --ci:#3B3B3B; --ci-2:#A3A4A6;
   --line:rgba(20,20,20,.14); --line-n:rgba(237,236,233,.16);
-  --serif:"Maru","Noto Serif KR",serif;
+  --serif:"ChosunMyungjo","AppleMyungjo",serif;
   --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
   --wrap:1240px; --gut:clamp(20px,5vw,56px);
   --ease:cubic-bezier(.2,.7,.1,1);
